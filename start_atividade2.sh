@@ -113,52 +113,24 @@ gnome-terminal --title="5-RViz Localization" --geometry=80x24+0+700 -- bash -c "
 
 sleep 4
 
-# Terminal 6: Teleop
-gnome-terminal --title="6-Teleop [TESTE A LOCALIZAÇÃO]" --geometry=90x30+350+200 -- bash -c "
+# Terminal 6: Navigation
+gnome-terminal --title="6-Navigation" --geometry=80x24+700+700 -- bash -c "
     source \"$SCRIPT_DIR/install/setup.bash\"
-    echo '═══════════════════════════════════════════════════════════'
-    echo '🎮 TERMINAL 6/6: Controle do Robô (TELEOP)'
-    echo '═══════════════════════════════════════════════════════════'
+    echo '═══════════════════════════════════════════════════'
+    echo '🧭 TERMINAL 6/6: Navigation (Nav2)'
+    echo '═══════════════════════════════════════════════════'
+    echo 'Iniciando Nav2 (BT Navigator, Controller, Planner)...'
     echo ''
-    echo '⚡ MANTENHA ESTA JANELA ATIVA PARA CONTROLAR!'
-    echo ''
-    echo '📋 Teclas de Movimento:'
-    echo '   ┌─────────────────────────────────┐'
-    echo '   │   i = Frente                    │'
-    echo '   │   , = Trás                      │'
-    echo '   │   j = Girar Esquerda            │'
-    echo '   │   l = Girar Direita             │'
-    echo '   │   k = Parar                     │'
-    echo '   │                                 │'
-    echo '   │   q = Aumentar velocidade       │'
-    echo '   │   z = Diminuir velocidade       │'
-    echo '   └─────────────────────────────────┘'
-    echo ''
-    echo '📍 COMO TESTAR A LOCALIZAÇÃO:'
-    echo '   1. Defina pose inicial no RViz (2D Pose Estimate)'
-    echo '   2. Observe nuvem de partículas aparecer'
-    echo '   3. Movimente o robô'
-    echo '   4. Observe:'
-    echo '      ✓ Partículas convergindo'
-    echo '      ✓ Elipse diminuindo'
-    echo '      ✓ Robô localizado no mapa'
-    echo ''
-    echo '   ⚡ Velocidades: Linear 2.0x | Angular 3.0x'
-    echo ''
-    echo '🎯 Teste em diferentes locais do mapa!'
-    echo ''
-    echo '═══════════════════════════════════════════════════════════'
-    echo ''
-    echo 'Aguarde 3 segundos...'
-    sleep 3
-    ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args --remap cmd_vel:=jetauto/cmd_vel -p speed:=2.0 -p turn:=3.0
+    ros2 launch robotics_class navigation.launch.py use_sim_time:=true
     exec bash
 " &
+
+sleep 5
 
 echo ""
 echo "✅ Todos os 6 terminais foram abertos!"
 echo ""
-echo "📋 Aguarde ~25 segundos para tudo inicializar"
+echo "📋 Aguarde ~30 segundos para tudo inicializar"
 echo ""
 echo "🎯 Sistema Atividade 2 (Código da Equipe):"
 echo "  1️⃣  Robot Description - Rodando"
@@ -166,7 +138,7 @@ echo "  2️⃣  Gazebo - Janela 3D com o robô"
 echo "  3️⃣  EKF - Filtro de odometria"
 echo "  4️⃣  AMCL + Map Server - Localização ativa"
 echo "  5️⃣  RViz - Visualização com covariância"
-echo "  6️⃣  Teleop - Controle do robô"
+echo "  6️⃣  Navigation - Nav2 (BT, Controller, Planner)"
 echo ""
 echo "📍 PRÓXIMOS PASSOS CRÍTICOS:"
 echo ""
@@ -175,11 +147,9 @@ echo "  2. No RViz, clique no botão '2D Pose Estimate'"
 echo "  3. Clique no mapa onde o robô está no Gazebo"
 echo "  4. Arraste para a direção que o robô aponta"
 echo "  5. Você verá partículas verdes aparecerem!"
-echo "  6. Movimente o robô e veja a localização convergir"
-echo ""
-echo "💡 DICA: Se não vir partículas, redefina a pose inicial!"
+echo "  6. Use '2D Goal Pose' no RViz para enviar objetivos de navegação"
 echo ""
 echo "📊 Verificar se está funcionando:"
 echo "  ros2 topic echo /amcl_pose"
-echo "  ros2 topic echo /particle_cloud"
+echo "  ros2 topic echo /navigate_to_pose/_action/status"
 echo ""

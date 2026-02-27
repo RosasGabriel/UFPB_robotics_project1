@@ -1,0 +1,224 @@
+[0.000000] (-) TimerEvent: {}
+[0.002269] (robotics_class) JobQueued: {'identifier': 'robotics_class', 'dependencies': OrderedDict()}
+[0.002711] (robotics_class) JobStarted: {'identifier': 'robotics_class'}
+[0.042878] (robotics_class) JobProgress: {'identifier': 'robotics_class', 'progress': 'cmake'}
+[0.047901] (robotics_class) JobProgress: {'identifier': 'robotics_class', 'progress': 'build'}
+[0.048075] (robotics_class) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/gab/robotics_ws/build/robotics_class', '--', '-j8', '-l8'], 'cwd': '/home/gab/robotics_ws/build/robotics_class', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'gab'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/gab'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/gab/robotics_ws'), ('TERM_PROGRAM_VERSION', '1.109.4'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/gab/.nvm/versions/node/v20.20.0/bin'), ('NVM_INC', '/home/gab/.nvm/versions/node/v20.20.0/include/node'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2321'), ('SYSTEMD_EXEC_PID', '2578'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '496767'), ('NVM_DIR', '/home/gab/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'gab'), ('JOURNAL_STREAM', '8:16612'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'gab'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/gab/.npm-global/bin:/opt/ros/humble/bin:/home/gab/.npm-global/bin:/home/gab/.nvm/versions/node/v20.20.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/gab:@/tmp/.ICE-unix/2552,unix/gab:/tmp/.ICE-unix/2552'), ('INVOCATION_ID', '74ac56a0720a4c4299d5c4c1f8cbabeb'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/gab/.config/Code/User/workspaceStorage/21f9acb0a686860435b7ce9afac71a8b/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.JRQDL3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-7c840469af.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/gab/robotics_ws/build/robotics_class'), ('TURTLEBOT3_MODEL', 'waffle'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/gab/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.098113] (-) TimerEvent: {}
+[0.199147] (-) TimerEvent: {}
+[0.300145] (-) TimerEvent: {}
+[0.400816] (-) TimerEvent: {}
+[0.501750] (-) TimerEvent: {}
+[0.519551] (robotics_class) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.603138] (-) TimerEvent: {}
+[0.703891] (-) TimerEvent: {}
+[0.804665] (-) TimerEvent: {}
+[0.887899] (robotics_class) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.904747] (-) TimerEvent: {}
+[1.005114] (-) TimerEvent: {}
+[1.088892] (robotics_class) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.092171] (robotics_class) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.094760] (robotics_class) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.105338] (-) TimerEvent: {}
+[1.107212] (robotics_class) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.110943] (robotics_class) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.137780] (robotics_class) StdoutLine: {'line': b'-- Generating done\n'}
+[1.140579] (robotics_class) StdoutLine: {'line': b'-- Build files have been written to: /home/gab/robotics_ws/build/robotics_class\n'}
+[1.204894] (robotics_class) CommandEnded: {'returncode': 0}
+[1.205968] (-) TimerEvent: {}
+[1.207849] (robotics_class) JobProgress: {'identifier': 'robotics_class', 'progress': 'install'}
+[1.224945] (robotics_class) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/gab/robotics_ws/build/robotics_class'], 'cwd': '/home/gab/robotics_ws/build/robotics_class', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'gab'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/gab'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/gab/robotics_ws'), ('TERM_PROGRAM_VERSION', '1.109.4'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/gab/.nvm/versions/node/v20.20.0/bin'), ('NVM_INC', '/home/gab/.nvm/versions/node/v20.20.0/include/node'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2321'), ('SYSTEMD_EXEC_PID', '2578'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '496767'), ('NVM_DIR', '/home/gab/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'gab'), ('JOURNAL_STREAM', '8:16612'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'gab'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/gab/.npm-global/bin:/opt/ros/humble/bin:/home/gab/.npm-global/bin:/home/gab/.nvm/versions/node/v20.20.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/gab:@/tmp/.ICE-unix/2552,unix/gab:/tmp/.ICE-unix/2552'), ('INVOCATION_ID', '74ac56a0720a4c4299d5c4c1f8cbabeb'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/gab/.config/Code/User/workspaceStorage/21f9acb0a686860435b7ce9afac71a8b/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.JRQDL3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-7c840469af.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/gab/robotics_ws/build/robotics_class'), ('TURTLEBOT3_MODEL', 'waffle'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/gab/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.246125] (robotics_class) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.247583] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch\n'}
+[1.247712] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/localization.launch.py\n'}
+[1.248079] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/robot_description.launch.py\n'}
+[1.248191] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/ekf.launch.py\n'}
+[1.248296] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/slam.launch.py\n'}
+[1.248415] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/navigation.launch.py\n'}
+[1.248521] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/rviz.launch.py\n'}
+[1.248617] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/simulation_world.launch.py\n'}
+[1.248707] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf\n'}
+[1.248794] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/inertial_matrix.xacro\n'}
+[1.248880] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/jetauto.xacro\n'}
+[1.248946] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/lidar.urdf.xacro\n'}
+[1.249127] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/materials.xacro\n'}
+[1.250181] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/p3d_plugin.gazebo.xacro\n'}
+[1.250330] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/jetauto_car.urdf.xacro\n'}
+[1.250428] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/depth_camera.urdf.xacro\n'}
+[1.250524] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/imu.urdf.xacro\n'}
+[1.250623] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models\n'}
+[1.250728] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table\n'}
+[1.250830] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table/model.config\n'}
+[1.250924] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table/model.sdf\n'}
+[1.251047] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto\n'}
+[1.251187] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/depth_camera_link_collision.stl\n'}
+[1.251321] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/wheel_left_back_link.stl\n'}
+[1.251469] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/mic_link.stl\n'}
+[1.251566] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/base_link.stl\n'}
+[1.251680] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/back_shell_link.stl\n'}
+[1.251802] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/base_link_collision.stl\n'}
+[1.251903] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/lidar_link.stl\n'}
+[1.252026] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/speaker_link.stl\n'}
+[1.252116] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/screen_link.stl\n'}
+[1.252216] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/depth_camera_link.stl\n'}
+[1.252305] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/wheel_left_front_link.stl\n'}
+[1.252417] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/screen_link_collision.stl\n'}
+[1.252515] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/wheel_right_back_link.stl\n'}
+[1.252601] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/wheel_right_front_link.stl\n'}
+[1.252691] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single\n'}
+[1.252782] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single/meshes\n'}
+[1.252870] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single/meshes/leaf.dae\n'}
+[1.252991] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single/model.config\n'}
+[1.253462] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single/model.sdf\n'}
+[1.253577] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1\n'}
+[1.253661] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials\n'}
+[1.253815] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures\n'}
+[1.253873] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures/wood_black_1.jpg\n'}
+[1.253924] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures/wood_black_3.png\n'}
+[1.253992] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures/fabric_1.jpg\n'}
+[1.254104] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures/wood_black.jpg\n'}
+[1.254327] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/scripts\n'}
+[1.254916] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/scripts/chair_1_cushion.material\n'}
+[1.256005] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/scripts/chair_1_frame.material\n'}
+[1.256128] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/meshes\n'}
+[1.256203] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/meshes/cushions.dae\n'}
+[1.256274] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/meshes/model.dae\n'}
+[1.256346] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/meshes/frame.dae\n'}
+[1.256426] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/model.config\n'}
+[1.256521] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/model.sdf\n'}
+[1.256618] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/refrigerator\n'}
+[1.256751] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/refrigerator/model.config\n'}
+[1.256838] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/refrigerator/refrigerator.stl\n'}
+[1.256915] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/refrigerator/model.sdf\n'}
+[1.257758] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/tv\n'}
+[1.258036] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/tv/model.config\n'}
+[1.258124] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/tv/model.sdf\n'}
+[1.258219] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/tv/tv.dae\n'}
+[1.258303] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sink\n'}
+[1.258378] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sink/model.config\n'}
+[1.258448] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sink/model.sdf\n'}
+[1.258516] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sink/sink.stl\n'}
+[1.258587] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1\n'}
+[1.258696] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials\n'}
+[1.258787] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/textures\n'}
+[1.258880] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/textures/leather.jpg\n'}
+[1.259015] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/textures/wood_dark_1.jpg\n'}
+[1.259447] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/scripts\n'}
+[1.259820] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/scripts/coffee_table_set_1_frame.material\n'}
+[1.259912] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/scripts/coffee_table_set_1_surf.material\n'}
+[1.260033] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes\n'}
+[1.260231] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/table_large_full.dae\n'}
+[1.260371] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/table_large_mid.dae\n'}
+[1.261936] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/table_large_top.dae\n'}
+[1.262214] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/table_large_frame.dae\n'}
+[1.262697] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/tables.dae\n'}
+[1.262838] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/model.dae\n'}
+[1.262975] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/model.config\n'}
+[1.263130] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/model.sdf\n'}
+[1.263262] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small\n'}
+[1.263416] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials\n'}
+[1.263550] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials/textures\n'}
+[1.263678] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials/textures/bronze.jpg\n'}
+[1.263882] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials/scripts\n'}
+[1.264032] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials/scripts/vase_pattern1.material\n'}
+[1.266483] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/meshes\n'}
+[1.266637] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/meshes/vase2.dae\n'}
+[1.266719] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/model.config\n'}
+[1.266874] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/model.sdf\n'}
+[1.267012] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/stove\n'}
+[1.267147] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/stove/model.config\n'}
+[1.267250] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/stove/stove.stl\n'}
+[1.267340] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/stove/model.sdf\n'}
+[1.267429] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair\n'}
+[1.267513] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/meshes\n'}
+[1.267601] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/meshes/base.dae\n'}
+[1.267690] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/meshes/seat.dae\n'}
+[1.267796] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/model.config\n'}
+[1.267906] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/model.sdf\n'}
+[1.268012] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/base_arena\n'}
+[1.268107] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/base_arena/model.config\n'}
+[1.268175] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/base_arena/model.sdf\n'}
+[1.268243] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/person\n'}
+[1.268316] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/person/walk.dae\n'}
+[1.268383] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/person/model.config\n'}
+[1.268458] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/person/model.sdf\n'}
+[1.268537] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small\n'}
+[1.268616] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials\n'}
+[1.268709] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials/textures\n'}
+[1.268787] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials/textures/metal_black_2.jpg\n'}
+[1.268879] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials/scripts\n'}
+[1.268943] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials/scripts/file_black.material\n'}
+[1.270324] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/meshes\n'}
+[1.270462] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/meshes/model.dae\n'}
+[1.270542] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/model.config\n'}
+[1.270623] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/model.sdf\n'}
+[1.270712] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining\n'}
+[1.271987] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials\n'}
+[1.272272] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/textures\n'}
+[1.272367] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/textures/wood_black_1.jpg\n'}
+[1.272459] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/textures/wood_black_3.png\n'}
+[1.272545] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/textures/wood_black.jpg\n'}
+[1.272641] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/scripts\n'}
+[1.272729] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/scripts/dining_table.material\n'}
+[1.272813] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/meshes\n'}
+[1.272924] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/meshes/table2.dae\n'}
+[1.273039] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/model.config\n'}
+[1.273164] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/model.sdf\n'}
+[1.273277] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1\n'}
+[1.273364] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials\n'}
+[1.273438] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials/textures\n'}
+[1.273519] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials/textures/fabric_black.jpg\n'}
+[1.273739] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials/scripts\n'}
+[1.274046] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials/scripts/sofa_set_1.material\n'}
+[1.274273] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes\n'}
+[1.274428] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_cushions_back.dae\n'}
+[1.274566] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_frame.dae\n'}
+[1.274677] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_cushions.dae\n'}
+[1.274779] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_cushions_bot.dae\n'}
+[1.274875] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_cushions_sides.dae\n'}
+[1.276001] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/model.dae\n'}
+[1.276685] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_full.dae\n'}
+[1.277674] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/model.config\n'}
+[1.277771] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/model.sdf\n'}
+[1.277872] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast\n'}
+[1.277965] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast/meshes\n'}
+[1.278051] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast/meshes/table3.dae\n'}
+[1.278136] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast/model.config\n'}
+[1.278247] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast/model.sdf\n'}
+[1.278354] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/bed\n'}
+[1.278442] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/bed/bed_model.stl\n'}
+[1.278524] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/bed/model.config\n'}
+[1.278607] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/bed/model.sdf\n'}
+[1.278692] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/rviz\n'}
+[1.278889] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/rviz/view.rviz\n'}
+[1.279462] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/rviz/localization_view.rviz\n'}
+[1.279550] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/worlds\n'}
+[1.279634] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/worlds/arena_1.world\n'}
+[1.279715] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/params\n'}
+[1.279796] (robotics_class) StdoutLine: {'line': b'-- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/params/default.yaml\n'}
+[1.279884] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/params/ekf.yaml\n'}
+[1.279974] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/maps\n'}
+[1.280077] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/maps/class_map.pgm\n'}
+[1.280166] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/maps/details.txt\n'}
+[1.280270] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/maps/class_map.yaml\n'}
+[1.280351] (robotics_class) StdoutLine: {'line': b'-- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/behavior_trees\n'}
+[1.280432] (robotics_class) StdoutLine: {'line': b'-- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/behavior_trees/my_nav_to_pose_bt.xml\n'}
+[1.280519] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/ament_index/resource_index/package_run_dependencies/robotics_class\n'}
+[1.280636] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/ament_index/resource_index/parent_prefix_path/robotics_class\n'}
+[1.280748] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/environment/ament_prefix_path.sh\n'}
+[1.280859] (robotics_class) StdoutLine: {'line': b'-- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/environment/ament_prefix_path.dsv\n'}
+[1.280944] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/environment/path.sh\n'}
+[1.281045] (robotics_class) StdoutLine: {'line': b'-- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/environment/path.dsv\n'}
+[1.281128] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/local_setup.bash\n'}
+[1.281260] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/local_setup.sh\n'}
+[1.281349] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/local_setup.zsh\n'}
+[1.281653] (robotics_class) StdoutLine: {'line': b'-- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/local_setup.dsv\n'}
+[1.281741] (robotics_class) StdoutLine: {'line': b'-- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/package.dsv\n'}
+[1.281825] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/ament_index/resource_index/packages/robotics_class\n'}
+[1.281908] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/cmake/robotics_classConfig.cmake\n'}
+[1.282024] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/cmake/robotics_classConfig-version.cmake\n'}
+[1.282108] (robotics_class) StdoutLine: {'line': b'-- Up-to-date: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/package.xml\n'}
+[1.282186] (robotics_class) CommandEnded: {'returncode': 0}
+[1.306534] (-) TimerEvent: {}
+[1.377192] (robotics_class) JobEnded: {'identifier': 'robotics_class', 'rc': 0}
+[1.378478] (-) EventReactorShutdown: {}

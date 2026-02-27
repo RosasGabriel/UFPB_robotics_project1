@@ -1,0 +1,216 @@
+[0.019s] Invoking command in '/home/gab/robotics_ws/build/robotics_class': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/gab/robotics_ws/src/robotics_class -DCMAKE_INSTALL_PREFIX=/home/gab/robotics_ws/install/robotics_class
+[0.480s] -- The C compiler identification is GNU 11.4.0
+[0.806s] -- The CXX compiler identification is GNU 11.4.0
+[0.823s] -- Detecting C compiler ABI info
+[0.918s] -- Detecting C compiler ABI info - done
+[0.924s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.926s] -- Detecting C compile features
+[0.927s] -- Detecting C compile features - done
+[0.933s] -- Detecting CXX compiler ABI info
+[1.000s] -- Detecting CXX compiler ABI info - done
+[1.008s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.008s] -- Detecting CXX compile features
+[1.008s] -- Detecting CXX compile features - done
+[1.030s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.184s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.329s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.429s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.431s] -- Added test 'lint_cmake' to check CMake code style
+[1.432s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.438s] -- Added test 'xmllint' to check XML markup files
+[1.440s] -- Configuring done
+[1.443s] -- Generating done
+[1.445s] -- Build files have been written to: /home/gab/robotics_ws/build/robotics_class
+[1.449s] Invoked command in '/home/gab/robotics_ws/build/robotics_class' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/gab/robotics_ws/src/robotics_class -DCMAKE_INSTALL_PREFIX=/home/gab/robotics_ws/install/robotics_class
+[1.451s] Invoking command in '/home/gab/robotics_ws/build/robotics_class': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gab/robotics_ws/build/robotics_class -- -j8 -l8
+[1.480s] Invoked command in '/home/gab/robotics_ws/build/robotics_class' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gab/robotics_ws/build/robotics_class -- -j8 -l8
+[1.488s] Invoking command in '/home/gab/robotics_ws/build/robotics_class': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gab/robotics_ws/build/robotics_class
+[1.494s] -- Install configuration: ""
+[1.494s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch
+[1.494s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/localization.launch.py
+[1.494s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/robot_description.launch.py
+[1.495s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/ekf.launch.py
+[1.495s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/slam.launch.py
+[1.495s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/navigation.launch.py
+[1.496s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/rviz.launch.py
+[1.496s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/launch/simulation_world.launch.py
+[1.496s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf
+[1.496s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/inertial_matrix.xacro
+[1.497s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/jetauto.xacro
+[1.497s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/lidar.urdf.xacro
+[1.497s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/materials.xacro
+[1.497s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/p3d_plugin.gazebo.xacro
+[1.498s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/jetauto_car.urdf.xacro
+[1.498s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/depth_camera.urdf.xacro
+[1.498s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/urdf/imu.urdf.xacro
+[1.499s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models
+[1.499s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table
+[1.499s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table/model.config
+[1.499s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table/model.sdf
+[1.499s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto
+[1.499s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/depth_camera_link_collision.stl
+[1.501s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/wheel_left_back_link.stl
+[1.506s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/mic_link.stl
+[1.507s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/base_link.stl
+[1.511s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/back_shell_link.stl
+[1.512s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/base_link_collision.stl
+[1.513s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/lidar_link.stl
+[1.521s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/speaker_link.stl
+[1.521s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/screen_link.stl
+[1.522s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/depth_camera_link.stl
+[1.524s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/wheel_left_front_link.stl
+[1.527s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/screen_link_collision.stl
+[1.527s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/wheel_right_back_link.stl
+[1.531s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/jetauto/wheel_right_front_link.stl
+[1.535s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single
+[1.535s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single/meshes
+[1.535s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single/meshes/leaf.dae
+[1.537s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single/model.config
+[1.538s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/plant_1_single/model.sdf
+[1.538s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1
+[1.538s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials
+[1.538s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures
+[1.539s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures/wood_black_1.jpg
+[1.544s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures/wood_black_3.png
+[1.550s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures/fabric_1.jpg
+[1.551s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/textures/wood_black.jpg
+[1.552s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/scripts
+[1.552s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/scripts/chair_1_cushion.material
+[1.552s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/materials/scripts/chair_1_frame.material
+[1.552s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/meshes
+[1.552s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/meshes/cushions.dae
+[1.558s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/meshes/model.dae
+[1.599s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/meshes/frame.dae
+[1.637s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/model.config
+[1.649s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/chair_1/model.sdf
+[1.656s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/refrigerator
+[1.656s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/refrigerator/model.config
+[1.662s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/refrigerator/refrigerator.stl
+[1.680s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/refrigerator/model.sdf
+[1.681s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/tv
+[1.681s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/tv/model.config
+[1.681s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/tv/model.sdf
+[1.685s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/tv/tv.dae
+[1.702s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sink
+[1.702s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sink/model.config
+[1.702s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sink/model.sdf
+[1.702s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sink/sink.stl
+[2.171s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1
+[2.172s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials
+[2.172s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/textures
+[2.172s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/textures/leather.jpg
+[2.178s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/textures/wood_dark_1.jpg
+[2.178s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/scripts
+[2.178s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/scripts/coffee_table_set_1_frame.material
+[2.179s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/materials/scripts/coffee_table_set_1_surf.material
+[2.179s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes
+[2.179s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/table_large_full.dae
+[2.181s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/table_large_mid.dae
+[2.183s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/table_large_top.dae
+[2.184s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/table_large_frame.dae
+[2.185s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/tables.dae
+[2.188s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/meshes/model.dae
+[2.244s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/model.config
+[2.249s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/coffee_table_set_1/model.sdf
+[2.251s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small
+[2.251s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials
+[2.251s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials/textures
+[2.251s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials/textures/bronze.jpg
+[2.253s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials/scripts
+[2.254s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/materials/scripts/vase_pattern1.material
+[2.255s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/meshes
+[2.255s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/meshes/vase2.dae
+[2.260s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/model.config
+[2.261s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/vase_small/model.sdf
+[2.262s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/stove
+[2.262s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/stove/model.config
+[2.268s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/stove/stove.stl
+[2.290s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/stove/model.sdf
+[2.291s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair
+[2.291s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/meshes
+[2.291s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/meshes/base.dae
+[2.311s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/meshes/seat.dae
+[2.354s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/model.config
+[2.355s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/kitchen_chair/model.sdf
+[2.356s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/base_arena
+[2.356s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/base_arena/model.config
+[2.358s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/base_arena/model.sdf
+[2.359s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/person
+[2.360s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/person/walk.dae
+[2.390s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/person/model.config
+[2.391s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/person/model.sdf
+[2.394s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small
+[2.394s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials
+[2.394s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials/textures
+[2.394s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials/textures/metal_black_2.jpg
+[2.406s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials/scripts
+[2.406s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/materials/scripts/file_black.material
+[2.408s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/meshes
+[2.408s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/meshes/model.dae
+[2.422s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/model.config
+[2.424s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/file_cabinet_small/model.sdf
+[2.429s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining
+[2.430s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials
+[2.430s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/textures
+[2.430s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/textures/wood_black_1.jpg
+[2.444s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/textures/wood_black_3.png
+[2.453s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/textures/wood_black.jpg
+[2.455s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/scripts
+[2.455s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/materials/scripts/dining_table.material
+[2.462s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/meshes
+[2.462s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/meshes/table2.dae
+[2.468s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/model.config
+[2.469s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_dining/model.sdf
+[2.470s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1
+[2.470s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials
+[2.470s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials/textures
+[2.470s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials/textures/fabric_black.jpg
+[2.549s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials/scripts
+[2.549s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/materials/scripts/sofa_set_1.material
+[2.550s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes
+[2.550s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_cushions_back.dae
+[2.553s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_frame.dae
+[2.561s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_cushions.dae
+[2.564s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_cushions_bot.dae
+[2.575s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_cushions_sides.dae
+[2.579s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/model.dae
+[2.590s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/meshes/sofa_full.dae
+[2.620s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/model.config
+[2.627s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/sofa_set_1/model.sdf
+[2.630s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast
+[2.630s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast/meshes
+[2.631s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast/meshes/table3.dae
+[2.700s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast/model.config
+[2.700s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/table_breakfast/model.sdf
+[2.702s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/bed
+[2.702s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/bed/bed_model.stl
+[2.707s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/bed/model.config
+[2.707s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/models/bed/model.sdf
+[2.707s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/rviz
+[2.708s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/rviz/view.rviz
+[2.708s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/rviz/localization_view.rviz
+[2.708s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/worlds
+[2.708s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/worlds/arena_1.world
+[2.716s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/params
+[2.716s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/params/default.yaml
+[2.722s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/params/ekf.yaml
+[2.722s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/maps
+[2.723s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/maps/class_map.pgm
+[2.724s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/maps/details.txt
+[2.724s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/maps/class_map.yaml
+[2.725s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/ament_index/resource_index/package_run_dependencies/robotics_class
+[2.725s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/ament_index/resource_index/parent_prefix_path/robotics_class
+[2.725s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/environment/ament_prefix_path.sh
+[2.725s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/environment/ament_prefix_path.dsv
+[2.726s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/environment/path.sh
+[2.726s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/environment/path.dsv
+[2.726s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/local_setup.bash
+[2.726s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/local_setup.sh
+[2.726s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/local_setup.zsh
+[2.726s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/local_setup.dsv
+[2.726s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/package.dsv
+[2.727s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/ament_index/resource_index/packages/robotics_class
+[2.727s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/cmake/robotics_classConfig.cmake
+[2.727s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/cmake/robotics_classConfig-version.cmake
+[2.727s] -- Installing: /home/gab/robotics_ws/install/robotics_class/share/robotics_class/package.xml
+[2.729s] Invoked command in '/home/gab/robotics_ws/build/robotics_class' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gab/robotics_ws/build/robotics_class
